@@ -1,0 +1,18 @@
+ElyonX Source-Available License
+Copyright (c) 2026 Panadurage Joshua Jacob Mishael Rupasinghe (Elyon Software). All Rights Reserved.
+
+1. GRANT OF VIEW-ONLY ACCESS
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software") via its official public repository, solely for the purpose of viewing, inspecting, and evaluating the source code (including for recruitment, academic review, or technical assessment).
+
+2. RESTRICTIONS
+Except with the prior, explicit written permission of the Copyright Holder, you may NOT:
+  a) Copy, reproduce, clone (beyond standard platform viewing/caching), or fork the Software for public or private distribution;
+  b) Modify, adapt, translate, reverse-engineer, decompile, or create derivative works based upon the Software or any part thereof;
+  c) Distribute, sublicense, publish, sell, lease, rent, or otherwise transfer the Software or any derivative works to any third party;
+  d) Use the Software, its architecture, trained model weights, or any portion of the code in any commercial, production, or live environment.
+
+3. OWNERSHIP
+The Copyright Holder retains all right, title, and interest in and to the Software, including all intellectual property rights therein. Nothing in this License grants you any right to use the trade names, trademarks, service marks, or product names of the Copyright Holder (including "ElyonX" and "Elyon Software").
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
