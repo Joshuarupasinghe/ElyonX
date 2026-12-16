@@ -682,3 +682,5 @@ npm run typecheck
 - **Inference Speed:** The model achieves an average prediction time of 0.19 ms per recommendation, yielding a throughput of over 5,000 recommendations per second on standard CPU environments.
 - **Prediction Accuracy:** The ML model demonstrated ~78% accuracy for sub-bass correction and ~80% accuracy for presence/attack adjustments.
 - **Directional Reliability:** For non-flat audio samples, the model correctly identified the necessary direction of the EQ change (boost vs. cut) 75–85% of the time.
+
+_This repository is made public strictly for portfolio and technical evaluation purposes. All rights reserved—please see LICENSE for terms._
